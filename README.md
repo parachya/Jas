@@ -1,0 +1,2 @@
+# Jas
+pkg install git
